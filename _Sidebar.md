@@ -12,10 +12,10 @@
 
 #### Controllers
 - [client/controllers/Direction](../wiki/client.controllers.Direction)
-- [client/controllers/Input](../wiki/client.controllers.Input)
-- [client/controllers/Rotation](../wiki/client.controllers.Rotation)
-- [client/controllers/Shake](../wiki/client.controllers.Shake)
 - [client/controllers/SpringCam](../wiki/client.controllers.SpringCam)
+- [client/controllers/Rotation](../wiki/client.controllers.Rotation)
+- [client/controllers/Input](../wiki/client.controllers.Input)
+- [client/controllers/Shake](../wiki/client.controllers.Shake)
 
 ### Server
 
@@ -23,7 +23,6 @@
 - [server/components/Essential](../wiki/server.components.Essential)
 - [server/components/Shield](../wiki/server.components.Shield)
 - [server/components/Tool](../wiki/server.components.Tool)
-- [server/components/Weapon](../wiki/server.components.Weapon)
 
 #### Modules
 - [server/modules/Action](../wiki/server.modules.Action)
