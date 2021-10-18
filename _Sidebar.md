@@ -11,11 +11,11 @@
 ### Client
 
 #### Controllers
-- [client/controllers/Direction](../wiki/client.controllers.Direction)
 - [client/controllers/SpringCam](../wiki/client.controllers.SpringCam)
+- [client/controllers/Direction](../wiki/client.controllers.Direction)
 - [client/controllers/Rotation](../wiki/client.controllers.Rotation)
-- [client/controllers/Input](../wiki/client.controllers.Input)
 - [client/controllers/Shake](../wiki/client.controllers.Shake)
+- [client/controllers/Input](../wiki/client.controllers.Input)
 
 ### Server
 
@@ -33,8 +33,8 @@
 
 #### Services
 
-- [server/services/ToolService](../wiki/server.services.ToolService)
 - [server/services/ToggleButton](../wiki/server.services.ToggleButton)
+- [server/services/ToolService](../wiki/server.services.ToolService)
 - [server/services/Rotation](../wiki/server.services.Rotation)
 
 ##### Combat Middleware
