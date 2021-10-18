@@ -4,6 +4,7 @@
 - [Exports](../wiki/Exports)
 
 ### Middleware
+- [Weapon](../wiki/Weapon-Middleware)
 
 ### Modules
 
