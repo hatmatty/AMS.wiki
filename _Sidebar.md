@@ -25,17 +25,17 @@
 - [server/components/Tool](../wiki/server.components.Tool)
 
 #### Modules
-- [server/modules/Action](../wiki/server.modules.Action)
-- [server/modules/AnimPlayer](../wiki/server.modules.AnimPlayer)
-- [server/modules/Defer](../wiki/server.modules.Defer)
 - [server/modules/InputParser](../wiki/server.modules.InputParser)
 - [server/modules/Middleware](../wiki/server.modules.Middleware)
+- [server/modules/AnimPlayer](../wiki/server.modules.AnimPlayer)
+- [server/modules/Action](../wiki/server.modules.Action)
+- [server/modules/Defer](../wiki/server.modules.Defer)
 
 #### Services
 
-- [server/services/Rotation](../wiki/server.services.Rotation)
-- [server/services/ToggleButton](../wiki/server.services.ToggleButton)
 - [server/services/ToolService](../wiki/server.services.ToolService)
+- [server/services/ToggleButton](../wiki/server.services.ToggleButton)
+- [server/services/Rotation](../wiki/server.services.Rotation)
 
 ##### Combat Middleware
 
