@@ -14,7 +14,7 @@ You simply need to require the Add Middleware function from the location of the 
 local AddHitMiddleware = require(game:GetService("ServerScriptService").server.components.Weapon).AddHitMiddleware
 
 AddHitMiddleware(function(stop, weapon, hit, debounce) 
-    if (hit.GetAttribute("Breakable") then
+    if hit.GetAttribute("Breakable") then
         print(weapon.Player.Name .. " broke a breakable part!")
         hit.Destroy()
     end
@@ -30,7 +30,7 @@ SafeZone.Position = Vector3.new(0,0,0)
 local AddDamageMiddleware = require(game:GetService("ServerScriptService").server.components.Weapon).AddDamageMiddleware
 
 AddDamageMiddleware(function(stop, weapon, Player) 
-    if ((Player.Character.HumanoidRootPart.Position-SafeZone.Position).Magnitude < 30) then -- the player is within 30 studs of the safezone part
+    if (Player.Character.HumanoidRootPart.Position-SafeZone.Position).Magnitude < 30 then -- the player is within 30 studs of the safezone part
         stop() -- stopping here will ensure that the player does not get damaged
     end
 end)
