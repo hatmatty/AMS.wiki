@@ -3,38 +3,19 @@ Location: [server/components/Weapon](../wiki/server.components.Weapon)
 
 ## Hit Middleware
 
-#### Parameters
+`Middleware`<[[`Weapon`](../wiki/server.components.Weapon.Weapon), `Instance`, `Map`<`Instance`, `boolean`\>]\> 
 
-| Name | Type |
-| :------ | :------ |
-| `player` | `Player` |
-| `distance` | `number` |
 
 ## Swing Middleware
 
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `player` | `Player` |
-| `distance` | `number` |
+`Middleware`<[[`Weapon`](../wiki/server.components.Weapon.Weapon)]\>
 
 
 ## Draw Middleware
 
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `player` | `Player` |
-| `distance` | `number` |
+`Middleware`<[[`Weapon`](../wiki/server.components.Weapon.Weapon)]\>
 
 
 ## Damage Middleware
 
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `player` | `Player` |
-| `distance` | `number` |
+`Middleware`<[[`Weapon`](../wiki/server.components.Weapon.Weapon), `Player`]\>
