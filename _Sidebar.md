@@ -5,6 +5,8 @@
 
 ### Middleware
 - [Weapon](../wiki/Weapon-Middleware)
+- [Shield](../wiki/Shield-Middleware)
+
 
 ### Modules
 
