@@ -3,6 +3,8 @@
 - [Home](../wiki/Home)
 - [Exports](../wiki/Exports)
 
+### Middleware
+
 ### Modules
 
 - [client/controllers/Direction](../wiki/client.controllers.Direction)
