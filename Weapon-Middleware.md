@@ -5,10 +5,15 @@ Location: [server/components/Weapon](../wiki/server.components.Weapon)
 
 `Middleware`<[[`Weapon`](../wiki/server.components.Weapon.Weapon), `Instance`, `Map`<`Instance`, `boolean`\>]\> 
 
+[`Weapon`](../wiki/server.components.Weapon.Weapon) - the weapon that did the hit
+`Instance` - the part that was hit
+`Map`<`Instance`, `boolean`\> - 
+
 
 ## Swing Middleware
 
 `Middleware`<[[`Weapon`](../wiki/server.components.Weapon.Weapon)]\>
+
 
 
 ## Draw Middleware
