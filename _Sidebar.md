@@ -4,7 +4,7 @@
 - [Exports](../wiki/Exports)
 
 ### Middleware
-- [Instructions](../wiki/Instructions)
+- [Overview](../wiki/Overview)
 - [Weapon](../wiki/Weapon-Middleware)
 - [Shield](../wiki/Shield-Middleware)
 
