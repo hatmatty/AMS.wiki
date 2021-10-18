@@ -45,11 +45,8 @@
 - [server/services/CombatMiddleware/Sounds](../wiki/server.services.CombatMiddleware.Sounds)
 - [server/services/CombatMiddleware/Stun](../wiki/server.services.CombatMiddleware.Stun)
 
-
-
 ### Shared
 
 - [shared/Config](../wiki/shared.Config)
 - [shared/events](../wiki/shared.events)
-- [shared/modules/spring](../wiki/shared.modules.spring)
 - [shared/types](../wiki/shared.types)
