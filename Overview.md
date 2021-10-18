@@ -11,6 +11,8 @@ You simply need to require the Add Middleware function from the location of the 
 
 `@example 1 - breakable parts`
 ```lua
+local AddHitMiddleware = require(game:GetService("ServerScriptService").server.components.Weapon).AddHitMiddleware
+
 AddHitMiddleware(function(stop, weapon, hit, debounce) 
     if (hit.GetAttribute("Breakable") then
         print(weapon.Player.Name .. " broke a breakable part!")
@@ -24,6 +26,8 @@ end)
 local SafeZone = Instance.new("BasePart")
 SafeZone.Parent = Workspace
 SafeZone.Position = Vector3.new(0,0,0)
+
+local AddDamageMiddleware = require(game:GetService("ServerScriptService").server.components.Weapon).AddDamageMiddleware
 
 AddDamageMiddleware(function(stop, weapon, Player) 
     if ((Player.Character.HumanoidRootPart.Position-SafeZone.Position).Magnitude < 30) then -- the player is within 30 studs of the safezone part
