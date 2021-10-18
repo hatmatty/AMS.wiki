@@ -38,6 +38,6 @@ end)
 
 ## Remarks
 
-Every middleware has a "stop" argument as its first parameter, if you call this function it will stop running the middleware and any other middlewares aswell as stopping the main area where the middleware was called from running. For instance, if you call stop() within a AddHitMiddleware, then the weapon script will stop at that point and will not do any damage to the hit instance if it's a player.
+stop - A callback parameter to every middleware. If called it will stop the current running middleware, all middlewares that haven't ran, aswell as stopping the area where the middlewares originate from. For instance, if you call stop() within a DamageMiddleware, it will stop the player from getting damaged.
 
 Also many of the game's components are built ontop of these middlewares. The BlockedMiddleware for instance, actually uses the HitMiddleware, making the sword decoupled from the shield. The game's particle effects, sound effects, and stun system also come from adding middleware functionality throughout the code.
