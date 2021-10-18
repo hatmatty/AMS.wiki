@@ -4,10 +4,9 @@
 - [Exports](../wiki/Exports)
 
 ### Middleware
+- [Instructions](../wiki/Instructions)
 - [Weapon](../wiki/Weapon-Middleware)
 - [Shield](../wiki/Shield-Middleware)
-- [Shield](../wiki/Instructions)
-
 
 ### Modules
 
