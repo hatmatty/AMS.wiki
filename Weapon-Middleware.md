@@ -1,7 +1,7 @@
 # Weapon Middleware
 Location: [server/components/Weapon](../wiki/server.components.Weapon)
 
-## Hit Middleware
+## Hit
 
 `Middleware`<[[`Weapon`](../wiki/server.components.Weapon.Weapon), `Instance`, `Map`<`Instance`, `boolean`\>]\> 
 
@@ -12,7 +12,7 @@ Location: [server/components/Weapon](../wiki/server.components.Weapon)
 The Hit middleware is called after the weapon adds the instance to the debounce map. It happens before the weapon does damage to the instance.
 
 
-## Swing Middleware
+## Swing
 
 `Middleware`<[[`Weapon`](../wiki/server.components.Weapon.Weapon)]\>
 
@@ -21,7 +21,7 @@ The Hit middleware is called after the weapon adds the instance to the debounce 
 This middleware is fired after the weapon begins the swing animation.
 
 
-## Draw Middleware
+## Draw
 
 `Middleware`<[[`Weapon`](../wiki/server.components.Weapon.Weapon)]\>
 
