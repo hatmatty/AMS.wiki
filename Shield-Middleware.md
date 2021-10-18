@@ -1,6 +1,6 @@
 # Shield Middleware
 
-Location: (../wiki/server.components.Shield)
+Location: [server/components/Shield](../wiki/server.components.Shield)
 
 ## Blocked
 
