@@ -2,14 +2,39 @@
 Location: [server/components/Weapon](../wiki/server.components.Weapon)
 
 ## Hit Middleware
-@param Weapon - 
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `player` | `Player` |
+| `distance` | `number` |
 
 ## Swing Middleware
-@param Weapon - 
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `player` | `Player` |
+| `distance` | `number` |
+
 
 ## Draw Middleware
-@param Weapon - 
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `player` | `Player` |
+| `distance` | `number` |
+
 
 ## Damage Middleware
-@param Weapon - 
-@param
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `player` | `Player` |
+| `distance` | `number` |
