@@ -2,6 +2,8 @@
 
 [server/services/CombatMiddleware/Sounds](../wiki/server.services.CombatMiddleware.Sounds).Sounds
 
+Attaches to the hit, blocked, and swing middlewares and plays a sound on these events.
+
 ## Implements
 
 - `OnInit`
@@ -42,7 +44,7 @@
 
 #### Defined in
 
-src/server/services/CombatMiddleware/Sounds.ts:27
+[src/server/services/CombatMiddleware/Sounds.ts:30](https://github.com/hatmatty/AET/blob/5485073/src/server/services/CombatMiddleware/Sounds.ts#L30)
 
 ___
 
@@ -60,4 +62,4 @@ OnInit.onInit
 
 #### Defined in
 
-src/server/services/CombatMiddleware/Sounds.ts:9
+[src/server/services/CombatMiddleware/Sounds.ts:12](https://github.com/hatmatty/AET/blob/5485073/src/server/services/CombatMiddleware/Sounds.ts#L12)

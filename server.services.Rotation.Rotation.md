@@ -34,7 +34,7 @@ OnInit.onInit
 
 #### Defined in
 
-[src/server/services/Rotation.ts:13](https://github.com/hatmatty/AET/blob/5e435eb/src/server/services/Rotation.ts#L13)
+[src/server/services/Rotation.ts:13](https://github.com/hatmatty/AET/blob/5485073/src/server/services/Rotation.ts#L13)
 
 ___
 
@@ -57,7 +57,7 @@ players that are within the distance passed in of the player passed in.
 
 #### Defined in
 
-[src/server/services/Rotation.ts:49](https://github.com/hatmatty/AET/blob/5e435eb/src/server/services/Rotation.ts#L49)
+[src/server/services/Rotation.ts:49](https://github.com/hatmatty/AET/blob/5485073/src/server/services/Rotation.ts#L49)
 
 ___
 
@@ -83,4 +83,4 @@ Takes in a player and their joint cframes and fires an UpdateRotation client eve
 
 #### Defined in
 
-[src/server/services/Rotation.ts:24](https://github.com/hatmatty/AET/blob/5e435eb/src/server/services/Rotation.ts#L24)
+[src/server/services/Rotation.ts:24](https://github.com/hatmatty/AET/blob/5485073/src/server/services/Rotation.ts#L24)

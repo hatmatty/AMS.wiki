@@ -28,4 +28,4 @@
 
 #### Defined in
 
-[src/server/modules/Middleware.ts:5](https://github.com/hatmatty/AET/blob/5e435eb/src/server/modules/Middleware.ts#L5)
+[src/server/modules/Middleware.ts:8](https://github.com/hatmatty/AET/blob/5485073/src/server/modules/Middleware.ts#L8)

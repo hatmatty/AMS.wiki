@@ -68,7 +68,7 @@
 
 #### Defined in
 
-[src/server/components/Weapon.ts:105](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Weapon.ts#L105)
+[src/server/components/Weapon.ts:105](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Weapon.ts#L105)
 
 ## Properties
 
@@ -82,7 +82,7 @@
 
 #### Defined in
 
-[src/server/components/Essential.ts:113](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Essential.ts#L113)
+[src/server/components/Essential.ts:118](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Essential.ts#L118)
 
 ___
 
@@ -92,7 +92,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Weapon.ts:51](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Weapon.ts#L51)
+[src/server/components/Weapon.ts:51](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Weapon.ts#L51)
 
 ___
 
@@ -102,7 +102,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Weapon.ts:44](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Weapon.ts#L44)
+[src/server/components/Weapon.ts:44](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Weapon.ts#L44)
 
 ___
 
@@ -112,7 +112,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Weapon.ts:43](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Weapon.ts#L43)
+[src/server/components/Weapon.ts:43](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Weapon.ts#L43)
 
 ___
 
@@ -140,7 +140,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Essential.ts:111](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Essential.ts#L111)
+[src/server/components/Essential.ts:116](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Essential.ts#L116)
 
 ___
 
@@ -154,7 +154,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Essential.ts:10](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Essential.ts#L10)
+[src/server/components/Essential.ts:15](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Essential.ts#L15)
 
 ___
 
@@ -168,7 +168,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Essential.ts:12](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Essential.ts#L12)
+[src/server/components/Essential.ts:17](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Essential.ts#L17)
 
 ___
 
@@ -196,7 +196,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Essential.ts:109](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Essential.ts#L109)
+[src/server/components/Essential.ts:114](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Essential.ts#L114)
 
 ___
 
@@ -210,7 +210,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Essential.ts:9](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Essential.ts#L9)
+[src/server/components/Essential.ts:14](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Essential.ts#L14)
 
 ___
 
@@ -224,7 +224,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Essential.ts:11](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Essential.ts#L11)
+[src/server/components/Essential.ts:16](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Essential.ts#L16)
 
 ___
 
@@ -234,7 +234,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Weapon.ts:45](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Weapon.ts#L45)
+[src/server/components/Weapon.ts:45](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Weapon.ts#L45)
 
 ___
 
@@ -248,7 +248,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Essential.ts:17](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Essential.ts#L17)
+[src/server/components/Essential.ts:22](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Essential.ts#L22)
 
 ___
 
@@ -262,7 +262,7 @@ ___
 
 #### Defined in
 
-src/server/components/Tool.ts:64
+[src/server/components/Tool.ts:64](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Tool.ts#L64)
 
 ___
 
@@ -272,7 +272,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Weapon.ts:42](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Weapon.ts#L42)
+[src/server/components/Weapon.ts:42](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Weapon.ts#L42)
 
 ___
 
@@ -286,7 +286,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Weapon.ts:47](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Weapon.ts#L47)
+[src/server/components/Weapon.ts:47](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Weapon.ts#L47)
 
 ___
 
@@ -316,7 +316,7 @@ ___
 
 #### Defined in
 
-src/server/components/Tool.ts:61
+[src/server/components/Tool.ts:61](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Tool.ts#L61)
 
 ___
 
@@ -347,7 +347,7 @@ ___
 
 #### Defined in
 
-src/server/components/Tool.ts:59
+[src/server/components/Tool.ts:59](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Tool.ts#L59)
 
 ___
 
@@ -377,7 +377,7 @@ ___
 
 #### Defined in
 
-src/server/components/Tool.ts:62
+[src/server/components/Tool.ts:62](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Tool.ts#L62)
 
 ___
 
@@ -391,7 +391,7 @@ ___
 
 #### Defined in
 
-src/server/components/Tool.ts:65
+[src/server/components/Tool.ts:65](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Tool.ts#L65)
 
 ___
 
@@ -405,7 +405,7 @@ ___
 
 #### Defined in
 
-src/server/components/Tool.ts:63
+[src/server/components/Tool.ts:63](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Tool.ts#L63)
 
 ## Methods
 
@@ -426,7 +426,7 @@ src/server/components/Tool.ts:63
 
 #### Defined in
 
-[src/server/components/Weapon.ts:126](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Weapon.ts#L126)
+[src/server/components/Weapon.ts:126](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Weapon.ts#L126)
 
 ___
 
@@ -446,7 +446,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Weapon.ts:40](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Weapon.ts#L40)
+[src/server/components/Weapon.ts:40](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Weapon.ts#L40)
 
 ___
 
@@ -467,7 +467,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Weapon.ts:39](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Weapon.ts#L39)
+[src/server/components/Weapon.ts:39](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Weapon.ts#L39)
 
 ___
 
@@ -485,7 +485,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Weapon.ts:53](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Weapon.ts#L53)
+[src/server/components/Weapon.ts:53](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Weapon.ts#L53)
 
 ___
 
@@ -503,7 +503,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Weapon.ts:77](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Weapon.ts#L77)
+[src/server/components/Weapon.ts:77](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Weapon.ts#L77)
 
 ___
 
@@ -524,7 +524,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Weapon.ts:159](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Weapon.ts#L159)
+[src/server/components/Weapon.ts:159](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Weapon.ts#L159)
 
 ___
 
@@ -562,7 +562,7 @@ ___
 
 #### Defined in
 
-src/server/components/Tool.ts:67
+[src/server/components/Tool.ts:67](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Tool.ts#L67)
 
 ___
 
@@ -613,7 +613,7 @@ ___
 
 #### Defined in
 
-src/server/components/Tool.ts:76
+[src/server/components/Tool.ts:76](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Tool.ts#L76)
 
 ___
 
@@ -694,4 +694,4 @@ ___
 
 #### Defined in
 
-src/server/components/Tool.ts:71
+[src/server/components/Tool.ts:71](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Tool.ts#L71)

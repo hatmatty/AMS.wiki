@@ -2,6 +2,8 @@
 
 [server/services/CombatMiddleware/Particles](../wiki/server.services.CombatMiddleware.Particles).Particles
 
+Attaches to the Hit and Blocked middleware and emits sparks on the blocked middleware and gore on the hit middleware if a player has been hit.
+
 ## Implements
 
 - `OnInit`
@@ -42,7 +44,7 @@
 
 #### Defined in
 
-src/server/services/CombatMiddleware/Particles.ts:24
+[src/server/services/CombatMiddleware/Particles.ts:27](https://github.com/hatmatty/AET/blob/5485073/src/server/services/CombatMiddleware/Particles.ts#L27)
 
 ___
 
@@ -62,7 +64,7 @@ ___
 
 #### Defined in
 
-src/server/services/CombatMiddleware/Particles.ts:48
+[src/server/services/CombatMiddleware/Particles.ts:51](https://github.com/hatmatty/AET/blob/5485073/src/server/services/CombatMiddleware/Particles.ts#L51)
 
 ___
 
@@ -80,4 +82,4 @@ OnInit.onInit
 
 #### Defined in
 
-src/server/services/CombatMiddleware/Particles.ts:9
+[src/server/services/CombatMiddleware/Particles.ts:12](https://github.com/hatmatty/AET/blob/5485073/src/server/services/CombatMiddleware/Particles.ts#L12)

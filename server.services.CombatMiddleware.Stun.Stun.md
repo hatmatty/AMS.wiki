@@ -2,6 +2,8 @@
 
 [server/services/CombatMiddleware/Stun](../wiki/server.services.CombatMiddleware.Stun).Stun
 
+Attaches to the blocked middleware and stuns the player who is blocked.
+
 ## Implements
 
 - `OnInit`
@@ -42,7 +44,7 @@
 
 #### Defined in
 
-src/server/services/CombatMiddleware/Stun.ts:36
+[src/server/services/CombatMiddleware/Stun.ts:39](https://github.com/hatmatty/AET/blob/5485073/src/server/services/CombatMiddleware/Stun.ts#L39)
 
 ___
 
@@ -60,4 +62,4 @@ OnInit.onInit
 
 #### Defined in
 
-src/server/services/CombatMiddleware/Stun.ts:11
+[src/server/services/CombatMiddleware/Stun.ts:14](https://github.com/hatmatty/AET/blob/5485073/src/server/services/CombatMiddleware/Stun.ts#L14)

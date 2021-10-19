@@ -33,7 +33,7 @@ OnInit.onInit
 
 #### Defined in
 
-[src/client/controllers/Input.ts:14](https://github.com/hatmatty/AET/blob/5e435eb/src/client/controllers/Input.ts#L14)
+[src/client/controllers/Input.ts:14](https://github.com/hatmatty/AET/blob/5485073/src/client/controllers/Input.ts#L14)
 
 ___
 
@@ -55,4 +55,4 @@ takes either a UserInputService.InputBegan or InputEnded event and then connects
 
 #### Defined in
 
-[src/client/controllers/Input.ts:25](https://github.com/hatmatty/AET/blob/5e435eb/src/client/controllers/Input.ts#L25)
+[src/client/controllers/Input.ts:25](https://github.com/hatmatty/AET/blob/5485073/src/client/controllers/Input.ts#L25)

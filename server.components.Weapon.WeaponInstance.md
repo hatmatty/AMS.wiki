@@ -159,7 +159,7 @@ ___
 
 #### Defined in
 
-src/server/components/Tool.ts:34
+[src/server/components/Tool.ts:34](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Tool.ts#L34)
 
 ___
 
@@ -345,7 +345,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Weapon.ts:31](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Weapon.ts#L31)
+[src/server/components/Weapon.ts:31](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Weapon.ts#L31)
 
 ___
 

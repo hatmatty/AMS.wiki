@@ -35,7 +35,7 @@ stores the direction the player's camera is facing in
 
 #### Defined in
 
-[src/client/controllers/Direction.ts:22](https://github.com/hatmatty/AET/blob/5e435eb/src/client/controllers/Direction.ts#L22)
+[src/client/controllers/Direction.ts:22](https://github.com/hatmatty/AET/blob/5485073/src/client/controllers/Direction.ts#L22)
 
 ___
 
@@ -47,7 +47,7 @@ stores the amount of heartbeats the camera has moved in a direction
 
 #### Defined in
 
-[src/client/controllers/Direction.ts:24](https://github.com/hatmatty/AET/blob/5e435eb/src/client/controllers/Direction.ts#L24)
+[src/client/controllers/Direction.ts:24](https://github.com/hatmatty/AET/blob/5485073/src/client/controllers/Direction.ts#L24)
 
 ## Methods
 
@@ -65,4 +65,4 @@ OnInit.onInit
 
 #### Defined in
 
-[src/client/controllers/Direction.ts:26](https://github.com/hatmatty/AET/blob/5e435eb/src/client/controllers/Direction.ts#L26)
+[src/client/controllers/Direction.ts:26](https://github.com/hatmatty/AET/blob/5485073/src/client/controllers/Direction.ts#L26)

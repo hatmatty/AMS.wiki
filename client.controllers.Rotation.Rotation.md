@@ -37,7 +37,7 @@ Other controllers can access this Enabled property to disable the body rotator
 
 #### Defined in
 
-[src/client/controllers/Rotation.ts:20](https://github.com/hatmatty/AET/blob/5e435eb/src/client/controllers/Rotation.ts#L20)
+[src/client/controllers/Rotation.ts:20](https://github.com/hatmatty/AET/blob/5485073/src/client/controllers/Rotation.ts#L20)
 
 ___
 
@@ -47,7 +47,7 @@ ___
 
 #### Defined in
 
-[src/client/controllers/Rotation.ts:22](https://github.com/hatmatty/AET/blob/5e435eb/src/client/controllers/Rotation.ts#L22)
+[src/client/controllers/Rotation.ts:22](https://github.com/hatmatty/AET/blob/5485073/src/client/controllers/Rotation.ts#L22)
 
 ___
 
@@ -57,7 +57,7 @@ ___
 
 #### Defined in
 
-[src/client/controllers/Rotation.ts:21](https://github.com/hatmatty/AET/blob/5e435eb/src/client/controllers/Rotation.ts#L21)
+[src/client/controllers/Rotation.ts:21](https://github.com/hatmatty/AET/blob/5485073/src/client/controllers/Rotation.ts#L21)
 
 ## Methods
 
@@ -79,7 +79,7 @@ Starts the character's rotation by connecting the renderstepped event to the thi
 
 #### Defined in
 
-[src/client/controllers/Rotation.ts:46](https://github.com/hatmatty/AET/blob/5e435eb/src/client/controllers/Rotation.ts#L46)
+[src/client/controllers/Rotation.ts:46](https://github.com/hatmatty/AET/blob/5485073/src/client/controllers/Rotation.ts#L46)
 
 ___
 
@@ -95,7 +95,7 @@ Simply calls cleanup on the janitor to stop any connected events such as the ren
 
 #### Defined in
 
-[src/client/controllers/Rotation.ts:280](https://github.com/hatmatty/AET/blob/5e435eb/src/client/controllers/Rotation.ts#L280)
+[src/client/controllers/Rotation.ts:280](https://github.com/hatmatty/AET/blob/5485073/src/client/controllers/Rotation.ts#L280)
 
 ___
 
@@ -121,7 +121,7 @@ Takes in a set of default offsets which should have been gathered before setting
 
 #### Defined in
 
-[src/client/controllers/Rotation.ts:124](https://github.com/hatmatty/AET/blob/5e435eb/src/client/controllers/Rotation.ts#L124)
+[src/client/controllers/Rotation.ts:124](https://github.com/hatmatty/AET/blob/5485073/src/client/controllers/Rotation.ts#L124)
 
 ___
 
@@ -141,7 +141,7 @@ OnInit.onInit
 
 #### Defined in
 
-[src/client/controllers/Rotation.ts:27](https://github.com/hatmatty/AET/blob/5e435eb/src/client/controllers/Rotation.ts#L27)
+[src/client/controllers/Rotation.ts:27](https://github.com/hatmatty/AET/blob/5485073/src/client/controllers/Rotation.ts#L27)
 
 ___
 
@@ -165,7 +165,7 @@ a number between -0.5 and 0.5.
 
 #### Defined in
 
-[src/client/controllers/Rotation.ts:299](https://github.com/hatmatty/AET/blob/5e435eb/src/client/controllers/Rotation.ts#L299)
+[src/client/controllers/Rotation.ts:299](https://github.com/hatmatty/AET/blob/5485073/src/client/controllers/Rotation.ts#L299)
 
 ___
 
@@ -189,7 +189,7 @@ a number which if negative is divded by 3 to make it less negative and then clam
 
 #### Defined in
 
-[src/client/controllers/Rotation.ts:288](https://github.com/hatmatty/AET/blob/5e435eb/src/client/controllers/Rotation.ts#L288)
+[src/client/controllers/Rotation.ts:288](https://github.com/hatmatty/AET/blob/5485073/src/client/controllers/Rotation.ts#L288)
 
 ___
 
@@ -213,7 +213,7 @@ Tweens the joint's cframe to be the newcframe over the a period of time equvalen
 
 #### Defined in
 
-[src/client/controllers/Rotation.ts:306](https://github.com/hatmatty/AET/blob/5e435eb/src/client/controllers/Rotation.ts#L306)
+[src/client/controllers/Rotation.ts:306](https://github.com/hatmatty/AET/blob/5485073/src/client/controllers/Rotation.ts#L306)
 
 ___
 
@@ -239,4 +239,4 @@ takes in a player and their joints as parameters and finds the motor6ds for the 
 
 #### Defined in
 
-[src/client/controllers/Rotation.ts:224](https://github.com/hatmatty/AET/blob/5e435eb/src/client/controllers/Rotation.ts#L224)
+[src/client/controllers/Rotation.ts:224](https://github.com/hatmatty/AET/blob/5485073/src/client/controllers/Rotation.ts#L224)

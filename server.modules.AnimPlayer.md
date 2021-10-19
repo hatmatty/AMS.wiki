@@ -12,15 +12,17 @@
 
 ▸ **playAnim**(`character`, `animation`, `info?`): `AnimationTrack`
 
+A utility function which plays an animation on a player's character.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `character` | `undefined` \| `Player` \| `Model` |
-| `animation` | `string` \| `number` |
-| `info?` | `Object` |
-| `info.Fade?` | `number` |
-| `info.Looped?` | `boolean` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `character` | `undefined` \| `Player` \| `Model` | either a player, a player's character, or undefined. if it's a player it will conver it to the player's character. if it's undefined it will error. |
+| `animation` | `string` \| `number` | either a string or number which is converted into an aniamtion instance |
+| `info?` | `Object` | info that will modify how the animation will be played |
+| `info.Fade?` | `number` | - |
+| `info.Looped?` | `boolean` | - |
 
 #### Returns
 
@@ -28,4 +30,4 @@
 
 #### Defined in
 
-[src/server/modules/AnimPlayer.ts:1](https://github.com/hatmatty/AET/blob/5e435eb/src/server/modules/AnimPlayer.ts#L1)
+[src/server/modules/AnimPlayer.ts:9](https://github.com/hatmatty/AET/blob/5485073/src/server/modules/AnimPlayer.ts#L9)

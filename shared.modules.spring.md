@@ -34,4 +34,4 @@
 
 #### Defined in
 
-[src/shared/modules/spring/index.d.ts:11](https://github.com/hatmatty/AET/blob/5e435eb/src/shared/modules/spring/index.d.ts#L11)
+[src/shared/modules/spring/index.d.ts:11](https://github.com/hatmatty/AET/blob/5485073/src/shared/modules/spring/index.d.ts#L11)

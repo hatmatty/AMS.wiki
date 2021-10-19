@@ -16,4 +16,4 @@
 
 #### Defined in
 
-src/server/components/Tool.ts:38
+[src/server/components/Tool.ts:38](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Tool.ts#L38)

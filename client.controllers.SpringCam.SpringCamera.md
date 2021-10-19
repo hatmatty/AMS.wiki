@@ -29,7 +29,7 @@ Manages the creation of a spring-based camera on a player's character
 
 #### Defined in
 
-[src/client/controllers/SpringCam.ts:15](https://github.com/hatmatty/AET/blob/5e435eb/src/client/controllers/SpringCam.ts#L15)
+[src/client/controllers/SpringCam.ts:15](https://github.com/hatmatty/AET/blob/5485073/src/client/controllers/SpringCam.ts#L15)
 
 ## Methods
 
@@ -45,7 +45,7 @@ Creates the spring camera on the player's head by creating a subject basepart an
 
 #### Defined in
 
-[src/client/controllers/SpringCam.ts:36](https://github.com/hatmatty/AET/blob/5e435eb/src/client/controllers/SpringCam.ts#L36)
+[src/client/controllers/SpringCam.ts:36](https://github.com/hatmatty/AET/blob/5485073/src/client/controllers/SpringCam.ts#L36)
 
 ___
 
@@ -61,7 +61,7 @@ Destroys the camera by cleaning up the janitor which has the subject added if th
 
 #### Defined in
 
-[src/client/controllers/SpringCam.ts:123](https://github.com/hatmatty/AET/blob/5e435eb/src/client/controllers/SpringCam.ts#L123)
+[src/client/controllers/SpringCam.ts:123](https://github.com/hatmatty/AET/blob/5485073/src/client/controllers/SpringCam.ts#L123)
 
 ___
 
@@ -81,7 +81,7 @@ OnInit.onInit
 
 #### Defined in
 
-[src/client/controllers/SpringCam.ts:20](https://github.com/hatmatty/AET/blob/5e435eb/src/client/controllers/SpringCam.ts#L20)
+[src/client/controllers/SpringCam.ts:20](https://github.com/hatmatty/AET/blob/5485073/src/client/controllers/SpringCam.ts#L20)
 
 ___
 
@@ -105,4 +105,4 @@ Updates the camera by setting the goal of the spring and updating the position o
 
 #### Defined in
 
-[src/client/controllers/SpringCam.ts:80](https://github.com/hatmatty/AET/blob/5e435eb/src/client/controllers/SpringCam.ts#L80)
+[src/client/controllers/SpringCam.ts:80](https://github.com/hatmatty/AET/blob/5485073/src/client/controllers/SpringCam.ts#L80)

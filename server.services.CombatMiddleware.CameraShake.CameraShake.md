@@ -2,6 +2,8 @@
 
 [server/services/CombatMiddleware/CameraShake](../wiki/server.services.CombatMiddleware.CameraShake).CameraShake
 
+Attaches to the Blocked, Swing, and Hit middleware and calls a camershake upon these events.
+
 ## Implements
 
 - `OnInit`
@@ -38,4 +40,4 @@ OnInit.onInit
 
 #### Defined in
 
-src/server/services/CombatMiddleware/CameraShake.ts:10
+[src/server/services/CombatMiddleware/CameraShake.ts:13](https://github.com/hatmatty/AET/blob/5485073/src/server/services/CombatMiddleware/CameraShake.ts#L13)

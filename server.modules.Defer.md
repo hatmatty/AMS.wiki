@@ -12,6 +12,10 @@
 
 ▸ **Defer**(`func`): `void`
 
+Defers a callback.
+
+**`parm`** Callback - a function that is called after being deffered
+
 #### Parameters
 
 | Name | Type |
@@ -24,4 +28,4 @@
 
 #### Defined in
 
-[src/server/modules/Defer.ts:1](https://github.com/hatmatty/AET/blob/5e435eb/src/server/modules/Defer.ts#L1)
+[src/server/modules/Defer.ts:5](https://github.com/hatmatty/AET/blob/5485073/src/server/modules/Defer.ts#L5)

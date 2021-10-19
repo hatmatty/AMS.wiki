@@ -60,7 +60,7 @@
 
 #### Defined in
 
-[src/server/components/Shield.ts:31](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Shield.ts#L31)
+[src/server/components/Shield.ts:31](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Shield.ts#L31)
 
 ## Properties
 
@@ -74,7 +74,7 @@
 
 #### Defined in
 
-[src/server/components/Essential.ts:113](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Essential.ts#L113)
+[src/server/components/Essential.ts:118](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Essential.ts#L118)
 
 ___
 
@@ -102,7 +102,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Essential.ts:111](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Essential.ts#L111)
+[src/server/components/Essential.ts:116](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Essential.ts#L116)
 
 ___
 
@@ -116,7 +116,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Shield.ts:26](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Shield.ts#L26)
+[src/server/components/Shield.ts:26](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Shield.ts#L26)
 
 ___
 
@@ -130,7 +130,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Shield.ts:29](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Shield.ts#L29)
+[src/server/components/Shield.ts:29](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Shield.ts#L29)
 
 ___
 
@@ -158,7 +158,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Essential.ts:109](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Essential.ts#L109)
+[src/server/components/Essential.ts:114](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Essential.ts#L114)
 
 ___
 
@@ -172,7 +172,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Shield.ts:25](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Shield.ts#L25)
+[src/server/components/Shield.ts:25](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Shield.ts#L25)
 
 ___
 
@@ -186,7 +186,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Shield.ts:28](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Shield.ts#L28)
+[src/server/components/Shield.ts:28](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Shield.ts#L28)
 
 ___
 
@@ -200,7 +200,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Essential.ts:17](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Essential.ts#L17)
+[src/server/components/Essential.ts:22](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Essential.ts#L22)
 
 ___
 
@@ -214,7 +214,7 @@ ___
 
 #### Defined in
 
-src/server/components/Tool.ts:64
+[src/server/components/Tool.ts:64](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Tool.ts#L64)
 
 ___
 
@@ -244,7 +244,7 @@ ___
 
 #### Defined in
 
-src/server/components/Tool.ts:61
+[src/server/components/Tool.ts:61](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Tool.ts#L61)
 
 ___
 
@@ -275,7 +275,7 @@ ___
 
 #### Defined in
 
-src/server/components/Tool.ts:59
+[src/server/components/Tool.ts:59](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Tool.ts#L59)
 
 ___
 
@@ -305,7 +305,7 @@ ___
 
 #### Defined in
 
-src/server/components/Tool.ts:62
+[src/server/components/Tool.ts:62](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Tool.ts#L62)
 
 ___
 
@@ -319,7 +319,7 @@ ___
 
 #### Defined in
 
-src/server/components/Tool.ts:65
+[src/server/components/Tool.ts:65](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Tool.ts#L65)
 
 ___
 
@@ -333,7 +333,7 @@ ___
 
 #### Defined in
 
-src/server/components/Tool.ts:63
+[src/server/components/Tool.ts:63](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Tool.ts#L63)
 
 ## Methods
 
@@ -354,7 +354,7 @@ src/server/components/Tool.ts:63
 
 #### Defined in
 
-[src/server/components/Shield.ts:51](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Shield.ts#L51)
+[src/server/components/Shield.ts:51](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Shield.ts#L51)
 
 ___
 
@@ -374,7 +374,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Shield.ts:59](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Shield.ts#L59)
+[src/server/components/Shield.ts:59](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Shield.ts#L59)
 
 ___
 
@@ -392,7 +392,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Shield.ts:65](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Shield.ts#L65)
+[src/server/components/Shield.ts:65](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Shield.ts#L65)
 
 ___
 
@@ -410,7 +410,7 @@ ___
 
 #### Defined in
 
-[src/server/components/Shield.ts:85](https://github.com/hatmatty/AET/blob/5e435eb/src/server/components/Shield.ts#L85)
+[src/server/components/Shield.ts:85](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Shield.ts#L85)
 
 ___
 
@@ -448,7 +448,7 @@ ___
 
 #### Defined in
 
-src/server/components/Tool.ts:67
+[src/server/components/Tool.ts:67](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Tool.ts#L67)
 
 ___
 
@@ -499,7 +499,7 @@ ___
 
 #### Defined in
 
-src/server/components/Tool.ts:76
+[src/server/components/Tool.ts:76](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Tool.ts#L76)
 
 ___
 
@@ -580,4 +580,4 @@ ___
 
 #### Defined in
 
-src/server/components/Tool.ts:71
+[src/server/components/Tool.ts:71](https://github.com/hatmatty/AET/blob/5485073/src/server/components/Tool.ts#L71)

@@ -26,7 +26,7 @@
 
 #### Defined in
 
-[src/shared/modules/spring/index.d.ts:2](https://github.com/hatmatty/AET/blob/5e435eb/src/shared/modules/spring/index.d.ts#L2)
+[src/shared/modules/spring/index.d.ts:2](https://github.com/hatmatty/AET/blob/5485073/src/shared/modules/spring/index.d.ts#L2)
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-[src/shared/modules/spring/index.d.ts:7](https://github.com/hatmatty/AET/blob/5e435eb/src/shared/modules/spring/index.d.ts#L7)
+[src/shared/modules/spring/index.d.ts:7](https://github.com/hatmatty/AET/blob/5485073/src/shared/modules/spring/index.d.ts#L7)
 
 ___
 
@@ -46,7 +46,7 @@ ___
 
 #### Defined in
 
-[src/shared/modules/spring/index.d.ts:3](https://github.com/hatmatty/AET/blob/5e435eb/src/shared/modules/spring/index.d.ts#L3)
+[src/shared/modules/spring/index.d.ts:3](https://github.com/hatmatty/AET/blob/5485073/src/shared/modules/spring/index.d.ts#L3)
 
 ___
 
@@ -56,7 +56,7 @@ ___
 
 #### Defined in
 
-[src/shared/modules/spring/index.d.ts:5](https://github.com/hatmatty/AET/blob/5e435eb/src/shared/modules/spring/index.d.ts#L5)
+[src/shared/modules/spring/index.d.ts:5](https://github.com/hatmatty/AET/blob/5485073/src/shared/modules/spring/index.d.ts#L5)
 
 ___
 
@@ -66,4 +66,4 @@ ___
 
 #### Defined in
 
-[src/shared/modules/spring/index.d.ts:8](https://github.com/hatmatty/AET/blob/5e435eb/src/shared/modules/spring/index.d.ts#L8)
+[src/shared/modules/spring/index.d.ts:8](https://github.com/hatmatty/AET/blob/5485073/src/shared/modules/spring/index.d.ts#L8)

@@ -2,9 +2,7 @@
 
 [server/modules/Action](../wiki/server.modules.Action).Action
 
-Groups a start and end function into an action which is utilized through the .Started and .Ended connections to track the state of the action.
-
-**`typeparm`** T - The tool that this action will be used on.
+An Aciton groups a reusable set of 2 functions, a start and end function. It tracks the state of these functions.
 
 ## Table of contents
 
@@ -42,7 +40,7 @@ Groups a start and end function into an action which is utilized through the .St
 
 #### Defined in
 
-[src/server/modules/Action.ts:29](https://github.com/hatmatty/AET/blob/5e435eb/src/server/modules/Action.ts#L29)
+[src/server/modules/Action.ts:27](https://github.com/hatmatty/AET/blob/5485073/src/server/modules/Action.ts#L27)
 
 ## Properties
 
@@ -54,7 +52,7 @@ use this to connect to when the tool ends
 
 #### Defined in
 
-[src/server/modules/Action.ts:18](https://github.com/hatmatty/AET/blob/5e435eb/src/server/modules/Action.ts#L18)
+[src/server/modules/Action.ts:16](https://github.com/hatmatty/AET/blob/5485073/src/server/modules/Action.ts#L16)
 
 ___
 
@@ -66,7 +64,7 @@ use this to connect to when the tool starts
 
 #### Defined in
 
-[src/server/modules/Action.ts:16](https://github.com/hatmatty/AET/blob/5e435eb/src/server/modules/Action.ts#L16)
+[src/server/modules/Action.ts:14](https://github.com/hatmatty/AET/blob/5485073/src/server/modules/Action.ts#L14)
 
 ___
 
@@ -78,7 +76,7 @@ use this to find whether the action has began / ended
 
 #### Defined in
 
-[src/server/modules/Action.ts:14](https://github.com/hatmatty/AET/blob/5e435eb/src/server/modules/Action.ts#L14)
+[src/server/modules/Action.ts:12](https://github.com/hatmatty/AET/blob/5485073/src/server/modules/Action.ts#L12)
 
 ___
 
@@ -96,7 +94,7 @@ ___
 
 #### Defined in
 
-[src/server/modules/Action.ts:27](https://github.com/hatmatty/AET/blob/5e435eb/src/server/modules/Action.ts#L27)
+[src/server/modules/Action.ts:25](https://github.com/hatmatty/AET/blob/5485073/src/server/modules/Action.ts#L25)
 
 ___
 
@@ -121,7 +119,7 @@ ___
 
 #### Defined in
 
-[src/server/modules/Action.ts:26](https://github.com/hatmatty/AET/blob/5e435eb/src/server/modules/Action.ts#L26)
+[src/server/modules/Action.ts:24](https://github.com/hatmatty/AET/blob/5485073/src/server/modules/Action.ts#L24)
 
 ___
 
@@ -133,7 +131,7 @@ many actions use a janitor so one is added by default
 
 #### Defined in
 
-[src/server/modules/Action.ts:20](https://github.com/hatmatty/AET/blob/5e435eb/src/server/modules/Action.ts#L20)
+[src/server/modules/Action.ts:18](https://github.com/hatmatty/AET/blob/5485073/src/server/modules/Action.ts#L18)
 
 ___
 
@@ -147,7 +145,7 @@ ___
 
 #### Defined in
 
-[src/server/modules/Action.ts:22](https://github.com/hatmatty/AET/blob/5e435eb/src/server/modules/Action.ts#L22)
+[src/server/modules/Action.ts:20](https://github.com/hatmatty/AET/blob/5485073/src/server/modules/Action.ts#L20)
 
 ## Methods
 
@@ -163,7 +161,7 @@ calls the _end() function, sets the status to "ENDED" and fires the Ended signal
 
 #### Defined in
 
-[src/server/modules/Action.ts:49](https://github.com/hatmatty/AET/blob/5e435eb/src/server/modules/Action.ts#L49)
+[src/server/modules/Action.ts:46](https://github.com/hatmatty/AET/blob/5485073/src/server/modules/Action.ts#L46)
 
 ___
 
@@ -179,4 +177,4 @@ calls the _start() function, sets the status to "STARTED" and fires the Started 
 
 #### Defined in
 
-[src/server/modules/Action.ts:37](https://github.com/hatmatty/AET/blob/5e435eb/src/server/modules/Action.ts#L37)
+[src/server/modules/Action.ts:34](https://github.com/hatmatty/AET/blob/5485073/src/server/modules/Action.ts#L34)

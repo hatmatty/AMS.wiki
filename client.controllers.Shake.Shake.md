@@ -26,7 +26,7 @@ Listens to attack status signals (when the player swing theirs sword, hits a pla
 
 #### Defined in
 
-[src/client/controllers/Shake.ts:16](https://github.com/hatmatty/AET/blob/5e435eb/src/client/controllers/Shake.ts#L16)
+[src/client/controllers/Shake.ts:16](https://github.com/hatmatty/AET/blob/5485073/src/client/controllers/Shake.ts#L16)
 
 ## Methods
 
@@ -44,4 +44,4 @@ OnInit.onInit
 
 #### Defined in
 
-[src/client/controllers/Shake.ts:23](https://github.com/hatmatty/AET/blob/5e435eb/src/client/controllers/Shake.ts#L23)
+[src/client/controllers/Shake.ts:23](https://github.com/hatmatty/AET/blob/5485073/src/client/controllers/Shake.ts#L23)
